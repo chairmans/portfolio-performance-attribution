@@ -1,0 +1,3 @@
+com\portfolio\performance\attribution\dto\AttributionResponseDtoSerializationTest.class
+com\portfolio\performance\attribution\PortfolioPerformanceAttributionApplicationTests.class
+com\portfolio\performance\attribution\service\AttributionServiceIntegrationTest.class
